@@ -1,87 +1,109 @@
-# 👋 Hi, I'm PSV Nikitha!
+# 👋 Hi, I'm PSV Nikitha
 
-### Product-Oriented AI & ML Undergraduate | Java Developer | Product Management Enthusiast
+🚀 Product-Oriented AI & ML Undergraduate passionate about building innovative technology solutions and exploring the intersection of Artificial Intelligence, product thinking, and user needs.
 
-I'm an AI & ML undergraduate at **Vishnu Institute of Technology**, passionate about building technology-driven solutions that connect innovation, design, and user needs.
+💻 Interested in Java Development, Machine Learning, Web Development, Natural Language Processing, and Product Management.
 
-I have a strong interest in **Artificial Intelligence, Machine Learning, Java Development, and Product Management**. I enjoy exploring new technologies, solving problems, collaborating with teams, and transforming ideas into meaningful solutions.
-
----
-
-### 🚀 About Me
-
-- 🎓 Pursuing B.Tech in Artificial Intelligence & Machine Learning.
-- 💻 Interested in Java Development, AI/ML, and Web Development.
-- 🧠 Exploring Product Management and user-centric problem-solving.
-- 🤝 Former GDG PR Core Member and E-Cell R&D Associate.
-- 🚀 Actively involved in entrepreneurship and technical communities.
-- 🏆 Hackathon winner and innovation enthusiast.
-- 🌱 Always learning, experimenting, and building something new.
+🌱 Currently exploring AI-powered applications, product development, user-centric design, and emerging AI tools.
 
 ---
 
-### 🛠️ Technical Skills
+# 🚀 Featured Projects
 
-**Programming Languages**
+## 🧠 NLP Project – Natural Language Processing
+
+A project focused on exploring Natural Language Processing techniques to enable computers to understand, process, and analyze human language.
+
+### Highlights:
+- Explores Natural Language Processing concepts and applications.
+- Focuses on text processing and language understanding.
+- Applies AI and NLP techniques to language-related problems.
+- Demonstrates practical implementation of AI-driven solutions.
+
+---
+
+## 🌟 Campus Leader – Student Community & Leadership
+
+A leadership initiative focused on representing student communities, promoting technology awareness, and encouraging student participation in learning and innovation activities.
+
+### Highlights:
+- Representing and engaging with student communities.
+- Promoting educational programs and technology initiatives.
+- Building communication, collaboration, and leadership skills.
+- Encouraging networking, peer learning, and student engagement.
+
+---
+
+## 🎯 Placements Pro – Placement Preparation Platform
+
+A project focused on supporting students throughout their placement journey through technology-driven solutions and career preparation.
+
+### Highlights:
+- Focuses on student placement preparation and career readiness.
+- Aims to simplify the placement preparation journey.
+- Encourages skill development and professional growth.
+- Designed to support students in achieving their career goals.
+
+---
+
+# 💻 Tech Stack
+
+### Programming Languages
 - Java
 - Python
+- C
 - SQL
-- HTML, CSS, JavaScript
 
-**Core Technologies**
+### Web Development
+- HTML5
+- CSS3
+- JavaScript
+
+### AI & Machine Learning
 - Machine Learning
-- Web Development
+- Natural Language Processing (NLP)
+- Google AI Studio
+- AntiGravity
+- Claude Code
+
+### Database & Backend
 - Firebase
 
-**Product & Design**
+### Product Management & Design
 - Product Lifecycle Basics
 - Requirement Analysis
 - Stakeholder Understanding
 - UI/UX Fundamentals
 - User-Centric Design
 
-**AI & Vibe Coding Tools**
-- AntiGravity
-- Google AI Studio
-- Claude Code
-- Firebase
+### Tools & Platforms
+- Git
+- GitHub
+- Infosys Springboard
 
 ---
 
-### 💼 Experience & Leadership
+# 💼 Experience & Leadership
 
-- **Former GDG (Google Developer Group) – PR Core Member**
-  - Managed public relations, official communications, and team coordination.
+### 🌐 Google Developer Group (GDG) – Former PR Core Member
+- Managed public relations and official communications.
+- Coordinated activities and communication across teams.
+- Contributed to community engagement and event coordination.
 
-- **Former Entrepreneurship Cell – R&D Associate**
-  - Contributed to idea validation, research, and innovation initiatives.
+### 💡 Entrepreneurship Cell – Former R&D Associate
+- Contributed to idea validation and research.
+- Participated in innovation and entrepreneurship initiatives.
+- Supported research-driven problem-solving activities.
 
-- **IET Member**
-  - Participating in technical and professional development activities.
-
-- **HCLTech Campus Ambassador**
-
-- **E-Cell IIT Bombay Campus Ambassador**
-
-- **Former VSSC Student Success Center Club – CHAMP**
-
----
-
-### 🚀 Featured Projects
-
-**1. FinanceAI – Personalized Finance & Investment Assistant**
-- AI-powered chatbot concept for personalized finance assistance.
-- Focused on investment tracking and financial insights.
-
-**2. TrackinPatent – Low-Cost Surveillance Mini FPV Drone**
-- Project focused on a low-cost surveillance drone concept.
-
-**3. Digitizing Student Profiles for Smarter Government**
-- Focused on digitizing student profiles to support smarter governance.
+### 🤝 Other Leadership & Community Roles
+- IET Member
+- HCLTech Campus Ambassador
+- E-Cell IIT Bombay Campus Ambassador
+- Former VSSC Student Success Center Club – CHAMP
 
 ---
 
-### 🏆 Achievements
+# 🏆 Achievements
 
 - 🥇 Winner – Failathon Hackathon
 - 🥇 Winner – Researchers Day Competition
@@ -91,7 +113,7 @@ I have a strong interest in **Artificial Intelligence, Machine Learning, Java De
 
 ---
 
-### 📜 Certifications
+# 📜 Certifications
 
 - Basics of Product Management
 - AI Tools Expert – Infosys Springboard
@@ -101,39 +123,26 @@ I have a strong interest in **Artificial Intelligence, Machine Learning, Java De
 
 ---
 
-### 🎓 Education
+# 🎓 Education
 
 **Vishnu Institute of Technology**
-B.Tech – Artificial Intelligence & Machine Learning | 2028
 
-**Bhashyam Junior College**
-Intermediate – MPC | 95.1%
+B.Tech – Artificial Intelligence & Machine Learning
 
-**Narayana Olympiad, Rajahmundry**
-SSC | 92.6%
+**CGPA:** 9.1
 
----
-
-### 🤝 Let's Connect!
-
-📧 Email: psvnikitha@gmail.com
-
-💻 GitHub: https://github.com/nikithapsv
+**Expected Graduation:** 2028
 
 ---
 
-*"Building ideas, exploring innovation, and turning technology into impact."* ✨
-<!--
-**nikithapsv/nikithapsv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 📫 Let's Connect
 
-Here are some ideas to get you started:
+- 💼 LinkedIn: [PSV Nikitha](https://www.linkedin.com/in/nikitha-psv-765168350/)
+- 💻 GitHub: [nikithapsv](https://github.com/nikithapsv)
+- 📧 Email: [psvnikitha@gmail.com](mailto:psvnikitha@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+⭐ Passionate about building innovative solutions, exploring emerging technologies, and transforming ideas into meaningful impact.
+
+✨ **Code • Innovate • Collaborate • Lead**
